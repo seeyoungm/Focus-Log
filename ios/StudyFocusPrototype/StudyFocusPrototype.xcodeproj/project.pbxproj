@@ -1,0 +1,422 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* StudyFocusPrototypeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* StudyFocusPrototypeApp.swift */; };
+		A10000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000002 /* ContentView.swift */; };
+		A10000010000000000000003 /* SessionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000003 /* SessionModels.swift */; };
+		A10000010000000000000004 /* CoreMLVideoInferenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000004 /* CoreMLVideoInferenceService.swift */; };
+		A10000010000000000000005 /* PrototypeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000005 /* PrototypeViewModel.swift */; };
+		A10000010000000000000006 /* StatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000006 /* StatusCard.swift */; };
+		A10000010000000000000008 /* ModelGuide.txt in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000008 /* ModelGuide.txt */; };
+		A10000010000000000000009 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000010 /* LaunchScreen.storyboard */; };
+		A10000010000000000000010 /* StudyFocusBlankClassifier.mlpackage in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000011 /* StudyFocusBlankClassifier.mlpackage */; };
+		A10000010000000000000011 /* MediaPipeFaceLandmarkerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000012 /* MediaPipeFaceLandmarkerService.swift */; };
+		A10000010000000000000012 /* face_landmarker.task in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000013 /* face_landmarker.task */; };
+		A10000010000000000000013 /* MPPMediaPipeFaceLandmarkerBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000015 /* MPPMediaPipeFaceLandmarkerBridge.m */; };
+		A10000010000000000000014 /* StudyBehaviorHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000016 /* StudyBehaviorHistoryStore.swift */; };
+		FF442829816DD4823F1B4B15 /* libPods-StudyFocusPrototype.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F9B111E7C6105F4E85C04A77 /* libPods-StudyFocusPrototype.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0FA0EEDC2B9BB14736CCC900 /* Pods-StudyFocusPrototype.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StudyFocusPrototype.release.xcconfig"; path = "Target Support Files/Pods-StudyFocusPrototype/Pods-StudyFocusPrototype.release.xcconfig"; sourceTree = "<group>"; };
+		809A9827F6DA8F3AE9FB0AA2 /* Pods-StudyFocusPrototype.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StudyFocusPrototype.debug.xcconfig"; path = "Target Support Files/Pods-StudyFocusPrototype/Pods-StudyFocusPrototype.debug.xcconfig"; sourceTree = "<group>"; };
+		A20000010000000000000001 /* StudyFocusPrototypeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyFocusPrototypeApp.swift; sourceTree = "<group>"; };
+		A20000010000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000010000000000000003 /* SessionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionModels.swift; sourceTree = "<group>"; };
+		A20000010000000000000004 /* CoreMLVideoInferenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreMLVideoInferenceService.swift; sourceTree = "<group>"; };
+		A20000010000000000000005 /* PrototypeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrototypeViewModel.swift; sourceTree = "<group>"; };
+		A20000010000000000000006 /* StatusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusCard.swift; sourceTree = "<group>"; };
+		A20000010000000000000008 /* ModelGuide.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ModelGuide.txt; sourceTree = "<group>"; };
+		A20000010000000000000009 /* StudyFocusPrototype.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudyFocusPrototype.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000010000000000000010 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A20000010000000000000011 /* StudyFocusBlankClassifier.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder; path = StudyFocusBlankClassifier.mlpackage; sourceTree = "<group>"; };
+		A20000010000000000000012 /* MediaPipeFaceLandmarkerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaPipeFaceLandmarkerService.swift; sourceTree = "<group>"; };
+		A20000010000000000000013 /* face_landmarker.task */ = {isa = PBXFileReference; lastKnownFileType = file; path = face_landmarker.task; sourceTree = "<group>"; };
+		A20000010000000000000014 /* MPPMediaPipeFaceLandmarkerBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MPPMediaPipeFaceLandmarkerBridge.h; sourceTree = "<group>"; };
+		A20000010000000000000015 /* MPPMediaPipeFaceLandmarkerBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MPPMediaPipeFaceLandmarkerBridge.m; sourceTree = "<group>"; };
+		A20000010000000000000016 /* StudyBehaviorHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyBehaviorHistoryStore.swift; sourceTree = "<group>"; };
+		F9B111E7C6105F4E85C04A77 /* libPods-StudyFocusPrototype.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-StudyFocusPrototype.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF442829816DD4823F1B4B15 /* libPods-StudyFocusPrototype.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B07ED4405058E3CC91B57EE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				809A9827F6DA8F3AE9FB0AA2 /* Pods-StudyFocusPrototype.debug.xcconfig */,
+				0FA0EEDC2B9BB14736CCC900 /* Pods-StudyFocusPrototype.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000010000000000000002 /* StudyFocusPrototype */,
+				A40000010000000000000003 /* Products */,
+				2B07ED4405058E3CC91B57EE /* Pods */,
+				F35E139585607A072B3710A8 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000010000000000000002 /* StudyFocusPrototype */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000001 /* StudyFocusPrototypeApp.swift */,
+				A20000010000000000000002 /* ContentView.swift */,
+				A40000010000000000000004 /* Models */,
+				A40000010000000000000005 /* Services */,
+				A40000010000000000000006 /* ViewModels */,
+				A40000010000000000000007 /* Views */,
+				A40000010000000000000008 /* Resources */,
+			);
+			path = StudyFocusPrototype;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000009 /* StudyFocusPrototype.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000003 /* SessionModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000004 /* CoreMLVideoInferenceService.swift */,
+				A20000010000000000000012 /* MediaPipeFaceLandmarkerService.swift */,
+				A20000010000000000000014 /* MPPMediaPipeFaceLandmarkerBridge.h */,
+				A20000010000000000000015 /* MPPMediaPipeFaceLandmarkerBridge.m */,
+				A20000010000000000000016 /* StudyBehaviorHistoryStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000006 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000005 /* PrototypeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000006 /* StatusCard.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000010 /* LaunchScreen.storyboard */,
+				A40000010000000000000009 /* Models */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000009 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000008 /* ModelGuide.txt */,
+				A20000010000000000000011 /* StudyFocusBlankClassifier.mlpackage */,
+				A20000010000000000000013 /* face_landmarker.task */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F35E139585607A072B3710A8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F9B111E7C6105F4E85C04A77 /* libPods-StudyFocusPrototype.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000010000000000000001 /* StudyFocusPrototype */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A60000010000000000000002 /* Build configuration list for PBXNativeTarget "StudyFocusPrototype" */;
+			buildPhases = (
+				0ED01AB7A852C1426C514463 /* [CP] Check Pods Manifest.lock */,
+				A30000010000000000000002 /* Sources */,
+				A30000010000000000000001 /* Frameworks */,
+				A30000010000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StudyFocusPrototype;
+			productName = StudyFocusPrototype;
+			productReference = A20000010000000000000009 /* StudyFocusPrototype.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A70000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A50000010000000000000001 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = A60000010000000000000001 /* Build configuration list for PBXProject "StudyFocusPrototype" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000010000000000000001;
+			productRefGroup = A40000010000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000010000000000000001 /* StudyFocusPrototype */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000010000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000010 /* StudyFocusBlankClassifier.mlpackage in Resources */,
+				A10000010000000000000012 /* face_landmarker.task in Resources */,
+				A10000010000000000000009 /* LaunchScreen.storyboard in Resources */,
+				A10000010000000000000008 /* ModelGuide.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0ED01AB7A852C1426C514463 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-StudyFocusPrototype-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000002 /* ContentView.swift in Sources */,
+				A10000010000000000000004 /* CoreMLVideoInferenceService.swift in Sources */,
+				A10000010000000000000011 /* MediaPipeFaceLandmarkerService.swift in Sources */,
+				A10000010000000000000013 /* MPPMediaPipeFaceLandmarkerBridge.m in Sources */,
+				A10000010000000000000005 /* PrototypeViewModel.swift in Sources */,
+				A10000010000000000000003 /* SessionModels.swift in Sources */,
+				A10000010000000000000006 /* StatusCard.swift in Sources */,
+				A10000010000000000000014 /* StudyBehaviorHistoryStore.swift in Sources */,
+				A10000010000000000000001 /* StudyFocusPrototypeApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A80000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A80000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A80000010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 809A9827F6DA8F3AE9FB0AA2 /* Pods-StudyFocusPrototype.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZP4Q94CCFF;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PODS_ROOT)/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework/ios-arm64/MediaPipeTasksVision.framework/Headers",
+					"$(PODS_ROOT)/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework/ios-arm64_x86_64-simulator/MediaPipeTasksVision.framework/Headers",
+				);
+				INFOPLIST_KEY_NSCameraUsageDescription = "Use the front camera to analyze study focus in real time.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lgai.studyfocusprototype;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "StudyFocusPrototype/StudyFocusPrototype-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A80000010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0FA0EEDC2B9BB14736CCC900 /* Pods-StudyFocusPrototype.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZP4Q94CCFF;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PODS_ROOT)/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework/ios-arm64/MediaPipeTasksVision.framework/Headers",
+					"$(PODS_ROOT)/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework/ios-arm64_x86_64-simulator/MediaPipeTasksVision.framework/Headers",
+				);
+				INFOPLIST_KEY_NSCameraUsageDescription = "Use the front camera to analyze study focus in real time.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lgai.studyfocusprototype;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "StudyFocusPrototype/StudyFocusPrototype-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A60000010000000000000001 /* Build configuration list for PBXProject "StudyFocusPrototype" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000010000000000000001 /* Debug */,
+				A80000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A60000010000000000000002 /* Build configuration list for PBXNativeTarget "StudyFocusPrototype" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000010000000000000003 /* Debug */,
+				A80000010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A70000010000000000000001 /* Project object */;
+}

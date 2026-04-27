@@ -1,0 +1,16 @@
+Add a CoreML focus model to this target.
+
+Recommended file name:
+- StudyFocusBlankClassifier.mlpackage
+- or StudyFocusBlankClassifier.mlmodel
+
+The prototype searches the app bundle for:
+- StudyFocusBlankClassifier.mlmodelc
+- StudyFocusClassifier.mlmodelc
+- FocusBlankClassifier.mlmodelc
+- FocusClassifier.mlmodelc
+
+Export command example:
+- python export_coreml.py --run-dir ./artifacts/daisee_blank/2026-04-12_v2
+
+If you drag a .mlpackage or .mlmodel into Xcode and include it in the target, Xcode will compile it into .mlmodelc automatically.
