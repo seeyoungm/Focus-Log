@@ -5,6 +5,9 @@ import SwiftUI
 
 @MainActor
 final class PrototypeViewModel: ObservableObject {
+    private static let nonFocusedAlertSoundKey = "FocusLog.nonFocusedAlertSoundEnabled"
+    private static let legacyNonFocusedAlertSoundKey = "StudyFocusPrototype.nonFocusedAlertSoundEnabled"
+
     @Published var focusState: FocusState = .waiting
     @Published var attentionState: AttentionState = .waiting
     @Published var drowsinessState: DrowsinessState = .placeholder
@@ -17,9 +20,16 @@ final class PrototypeViewModel: ObservableObject {
     @Published var faceBoundingBox: CGRect?
     @Published var showsFaceMeshOverlay = false
     @Published var usesHeadDirectionForAttention = false
-    @Published var isNonFocusedAlertSoundEnabled = UserDefaults.standard.object(forKey: "StudyFocusPrototype.nonFocusedAlertSoundEnabled") as? Bool ?? false {
+    @Published var isNonFocusedAlertSoundEnabled = {
+        let defaults = UserDefaults.standard
+        if defaults.object(forKey: PrototypeViewModel.nonFocusedAlertSoundKey) != nil {
+            return defaults.bool(forKey: PrototypeViewModel.nonFocusedAlertSoundKey)
+        }
+        return defaults.object(forKey: PrototypeViewModel.legacyNonFocusedAlertSoundKey) as? Bool ?? false
+    }() {
         didSet {
-            UserDefaults.standard.set(isNonFocusedAlertSoundEnabled, forKey: "StudyFocusPrototype.nonFocusedAlertSoundEnabled")
+            UserDefaults.standard.set(isNonFocusedAlertSoundEnabled, forKey: PrototypeViewModel.nonFocusedAlertSoundKey)
+            UserDefaults.standard.removeObject(forKey: PrototypeViewModel.legacyNonFocusedAlertSoundKey)
             if !isNonFocusedAlertSoundEnabled {
                 nonFocusedAlertTask?.cancel()
                 nonFocusedAlertPlayer.stop()
@@ -2584,10 +2594,27 @@ private enum CameraCaptureError: LocalizedError {
 }
 
 private final class StudyCoachKeychainStore {
-    private let service = "com.lgai.studyfocusprototype.openai"
+    private let service = "com.lgai.focuslog.openai"
+    private let legacyService = "com.lgai.studyfocusprototype.openai"
     private let account = "default_api_key"
 
     func loadAPIKey() -> String? {
+        if let apiKey = loadAPIKey(service: service) {
+            return apiKey
+        }
+        return loadAPIKey(service: legacyService)
+    }
+
+    func saveAPIKey(_ apiKey: String) throws {
+        try saveAPIKey(apiKey, service: service)
+    }
+
+    func deleteAPIKey() throws {
+        try deleteAPIKey(service: service)
+        try deleteAPIKey(service: legacyService)
+    }
+
+    private func loadAPIKey(service: String) -> String? {
         let query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: service,
@@ -2607,7 +2634,7 @@ private final class StudyCoachKeychainStore {
         return apiKey
     }
 
-    func saveAPIKey(_ apiKey: String) throws {
+    private func saveAPIKey(_ apiKey: String, service: String) throws {
         let data = Data(apiKey.utf8)
         let query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
@@ -2635,7 +2662,7 @@ private final class StudyCoachKeychainStore {
         }
     }
 
-    func deleteAPIKey() throws {
+    private func deleteAPIKey(service: String) throws {
         let query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: service,

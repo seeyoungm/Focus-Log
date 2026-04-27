@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct StudyFocusPrototypeApp: App {
+struct FocusLogApp: App {
     @StateObject private var viewModel = PrototypeViewModel()
     @Environment(\.scenePhase) private var scenePhase
 

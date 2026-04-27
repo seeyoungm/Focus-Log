@@ -4,11 +4,38 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PROJECT_PATH="$ROOT_DIR/ios/StudyFocusPrototype/StudyFocusPrototype.xcodeproj"
-SCHEME="${SCHEME:-StudyFocusPrototype}"
+SCHEME="${SCHEME:-FocusLog}"
 DEVICE_ID="${DEVICE_ID:-00008101-000A603801A1001E}"
-BUNDLE_ID="${BUNDLE_ID:-com.lgai.studyfocusprototype}"
-DERIVED_DATA="${DERIVED_DATA:-$HOME/Library/Developer/Xcode/DerivedData/StudyFocusPrototype-dtuwmvlhqdfkbbdajtjyaocbgsit}"
-APP_PATH="$DERIVED_DATA/Build/Products/Debug-iphoneos/StudyFocusPrototype.app"
+BUNDLE_ID="${BUNDLE_ID:-com.lgai.focuslog}"
+DERIVED_DATA_ROOT="${DERIVED_DATA_ROOT:-$HOME/Library/Developer/Xcode/DerivedData}"
+APP_NAME="${APP_NAME:-FocusLog.app}"
+
+resolve_derived_data_path() {
+  if [[ -n "${DERIVED_DATA:-}" ]]; then
+    print -r -- "$DERIVED_DATA"
+    return
+  fi
+
+  local candidate
+  candidate="$(
+    ls -dt \
+      "$DERIVED_DATA_ROOT"/FocusLog-* \
+      "$DERIVED_DATA_ROOT"/StudyFocusPrototype-* \
+      2>/dev/null | head -n 1 || true
+  )"
+
+  if [[ -z "$candidate" ]]; then
+    candidate="$DERIVED_DATA_ROOT/FocusLog"
+  fi
+
+  print -r -- "$candidate"
+}
+
+resolve_app_path() {
+  local derived_data
+  derived_data="$(resolve_derived_data_path)"
+  print -r -- "$derived_data/Build/Products/Debug-iphoneos/$APP_NAME"
+}
 
 timestamp() {
   date '+%H:%M:%S'
@@ -21,7 +48,7 @@ log() {
 show_menu() {
   cat <<EOF
 
-StudyFocus iPhone Runner
+FocusLog iPhone Runner
   r : rebuild + install + relaunch
   l : launch installed app
   k : terminate running app
@@ -42,15 +69,18 @@ build_app() {
 }
 
 install_app() {
-  if [[ ! -d "$APP_PATH" ]]; then
-    log "Built app not found at $APP_PATH"
+  local app_path
+  app_path="$(resolve_app_path)"
+
+  if [[ ! -d "$app_path" ]]; then
+    log "Built app not found at $app_path"
     return 1
   fi
 
   log "Installing app on device"
   xcrun devicectl device install app \
     --device "$DEVICE_ID" \
-    "$APP_PATH"
+    "$app_path"
 }
 
 launch_app() {
@@ -66,7 +96,7 @@ find_pid() {
     --device "$DEVICE_ID" \
     --columns pid \
     --columns Name \
-    | awk '/StudyFocusPrototype/ { print $1 }'
+    | awk 'NR > 1 && /FocusLog|StudyFocusPrototype/ { print $1 }'
 }
 
 print_process() {
@@ -75,7 +105,7 @@ print_process() {
     --device "$DEVICE_ID" \
     --columns pid \
     --columns Name \
-    | rg 'StudyFocusPrototype|PID' || true
+    | rg 'FocusLog|StudyFocusPrototype|PID' || true
 }
 
 terminate_app() {
@@ -83,7 +113,7 @@ terminate_app() {
   pid="$(find_pid | head -n 1)"
 
   if [[ -z "${pid:-}" ]]; then
-    log "No running StudyFocusPrototype process found"
+    log "No running FocusLog process found"
     return 0
   fi
 

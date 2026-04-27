@@ -99,6 +99,8 @@ final class CoreMLVideoInferenceService: @unchecked Sendable {
 
     private func locateCompiledModelURL() throws -> URL {
         let modelNames = [
+            "FocusLogBlankClassifier",
+            "FocusLogClassifier",
             "StudyFocusBlankClassifier",
             "StudyFocusClassifier",
             "FocusBlankClassifier",

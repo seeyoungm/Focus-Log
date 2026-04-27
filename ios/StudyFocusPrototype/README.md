@@ -1,4 +1,4 @@
-# StudyFocusPrototype
+# FocusLog
 
 SwiftUI iPhone simulator prototype for the study-focus project.
 
@@ -19,8 +19,8 @@ python export_coreml.py \
   --run-dir ./artifacts/daisee_blank/2026-04-12_v2
 ```
 
-2. Drag the exported `.mlpackage` or `.mlmodel` into the `StudyFocusPrototype` target in Xcode.
-3. Prefer the file name `StudyFocusBlankClassifier.mlpackage`.
+2. Drag the exported `.mlpackage` or `.mlmodel` into the `FocusLog` target in Xcode.
+3. Prefer the file name `FocusLogBlankClassifier.mlpackage`.
 
 Xcode will compile it into `.mlmodelc` automatically at build time.
 
@@ -28,11 +28,13 @@ Xcode will compile it into `.mlmodelc` automatically at build time.
 
 1. Open `ios/StudyFocusPrototype/StudyFocusPrototype.xcodeproj` in Xcode.
 2. Choose an iPhone Simulator.
-3. Run the `StudyFocusPrototype` scheme.
+3. Run the `FocusLog` scheme.
 4. Tap `Pick Test Video` and choose a clip.
 
 The app automatically searches the bundle for:
 
+- `FocusLogBlankClassifier`
+- `FocusLogClassifier`
 - `StudyFocusBlankClassifier`
 - `StudyFocusClassifier`
 - `FocusBlankClassifier`

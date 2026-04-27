@@ -1,10 +1,12 @@
 Add a CoreML focus model to this target.
 
 Recommended file name:
-- StudyFocusBlankClassifier.mlpackage
-- or StudyFocusBlankClassifier.mlmodel
+- FocusLogBlankClassifier.mlpackage
+- or FocusLogBlankClassifier.mlmodel
 
 The prototype searches the app bundle for:
+- FocusLogBlankClassifier.mlmodelc
+- FocusLogClassifier.mlmodelc
 - StudyFocusBlankClassifier.mlmodelc
 - StudyFocusClassifier.mlmodelc
 - FocusBlankClassifier.mlmodelc

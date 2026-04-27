@@ -28,12 +28,12 @@ def parse_args() -> argparse.Namespace:
         "--output",
         type=Path,
         default=None,
-        help="Output CoreML file. Defaults to RUN_DIR/StudyFocusBlankClassifier.mlpackage",
+        help="Output CoreML file. Defaults to RUN_DIR/FocusLogBlankClassifier.mlpackage",
     )
     parser.add_argument(
         "--model-name",
         type=str,
-        default="StudyFocusBlankClassifier",
+        default="FocusLogBlankClassifier",
         help="Base name used when --output is omitted",
     )
     parser.add_argument(
@@ -109,7 +109,7 @@ def main() -> None:
     )
 
     mlmodel.author = "OpenAI Codex"
-    mlmodel.short_description = "Study focus blank/focused classifier exported from the DAiSEE pipeline."
+    mlmodel.short_description = "FocusLog blank/focused classifier exported from the DAiSEE pipeline."
     mlmodel.input_description["clip"] = (
         f"Normalized video tensor shaped [1, 3, {num_frames}, {frame_size}, {frame_size}]"
     )

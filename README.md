@@ -1,4 +1,4 @@
-# Study Focus Detector
+# FocusLog
 
 `MediaPipe Face Mesh`와 웹캠을 사용해서 졸음 상태를 감지하는 파이썬 시작 프로젝트입니다.
 
@@ -184,24 +184,26 @@ python export_coreml.py \
 
 기본 출력물은 아래처럼 저장됩니다.
 
-- `artifacts/daisee_blank/YYYY-MM-DD_vN/StudyFocusBlankClassifier.mlpackage`
+- `artifacts/daisee_blank/YYYY-MM-DD_vN/FocusLogBlankClassifier.mlpackage`
 
 ### 2. Xcode에 모델 넣기
 
 1. `ios/StudyFocusPrototype/StudyFocusPrototype.xcodeproj`를 엽니다.
-2. 방금 만든 `StudyFocusBlankClassifier.mlpackage` 또는 `.mlmodel`을 프로젝트에 드래그합니다.
-3. `StudyFocusPrototype` 타깃에 포함되도록 체크합니다.
+2. 방금 만든 `FocusLogBlankClassifier.mlpackage` 또는 `.mlmodel`을 프로젝트에 드래그합니다.
+3. `FocusLog` 타깃에 포함되도록 체크합니다.
 
 Xcode가 빌드할 때 자동으로 `.mlmodelc`로 컴파일합니다.
 
 ### 3. 시뮬레이터 실행
 
 1. iPhone Simulator를 선택합니다.
-2. `StudyFocusPrototype` 스킴을 실행합니다.
+2. `FocusLog` 스킴을 실행합니다.
 3. 앱에서 `Pick Test Video`를 눌러 테스트 영상을 고릅니다.
 
 프로토타입은 모델 이름을 아래 순서로 자동 탐색합니다.
 
+- `FocusLogBlankClassifier`
+- `FocusLogClassifier`
 - `StudyFocusBlankClassifier`
 - `StudyFocusClassifier`
 - `FocusBlankClassifier`

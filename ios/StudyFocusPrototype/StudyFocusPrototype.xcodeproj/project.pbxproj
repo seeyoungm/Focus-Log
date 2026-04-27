@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A10000010000000000000001 /* StudyFocusPrototypeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* StudyFocusPrototypeApp.swift */; };
+		A10000010000000000000001 /* FocusLogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* FocusLogApp.swift */; };
 		A10000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000002 /* ContentView.swift */; };
 		A10000010000000000000003 /* SessionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000003 /* SessionModels.swift */; };
 		A10000010000000000000004 /* CoreMLVideoInferenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000004 /* CoreMLVideoInferenceService.swift */; };
@@ -15,7 +15,7 @@
 		A10000010000000000000006 /* StatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000006 /* StatusCard.swift */; };
 		A10000010000000000000008 /* ModelGuide.txt in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000008 /* ModelGuide.txt */; };
 		A10000010000000000000009 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000010 /* LaunchScreen.storyboard */; };
-		A10000010000000000000010 /* StudyFocusBlankClassifier.mlpackage in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000011 /* StudyFocusBlankClassifier.mlpackage */; };
+		A10000010000000000000010 /* FocusLogBlankClassifier.mlpackage in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000011 /* FocusLogBlankClassifier.mlpackage */; };
 		A10000010000000000000011 /* MediaPipeFaceLandmarkerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000012 /* MediaPipeFaceLandmarkerService.swift */; };
 		A10000010000000000000012 /* face_landmarker.task in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000013 /* face_landmarker.task */; };
 		A10000010000000000000013 /* MPPMediaPipeFaceLandmarkerBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000015 /* MPPMediaPipeFaceLandmarkerBridge.m */; };
@@ -26,16 +26,16 @@
 /* Begin PBXFileReference section */
 		0FA0EEDC2B9BB14736CCC900 /* Pods-StudyFocusPrototype.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StudyFocusPrototype.release.xcconfig"; path = "Target Support Files/Pods-StudyFocusPrototype/Pods-StudyFocusPrototype.release.xcconfig"; sourceTree = "<group>"; };
 		809A9827F6DA8F3AE9FB0AA2 /* Pods-StudyFocusPrototype.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StudyFocusPrototype.debug.xcconfig"; path = "Target Support Files/Pods-StudyFocusPrototype/Pods-StudyFocusPrototype.debug.xcconfig"; sourceTree = "<group>"; };
-		A20000010000000000000001 /* StudyFocusPrototypeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyFocusPrototypeApp.swift; sourceTree = "<group>"; };
+		A20000010000000000000001 /* FocusLogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusLogApp.swift; sourceTree = "<group>"; };
 		A20000010000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A20000010000000000000003 /* SessionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionModels.swift; sourceTree = "<group>"; };
 		A20000010000000000000004 /* CoreMLVideoInferenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreMLVideoInferenceService.swift; sourceTree = "<group>"; };
 		A20000010000000000000005 /* PrototypeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrototypeViewModel.swift; sourceTree = "<group>"; };
 		A20000010000000000000006 /* StatusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusCard.swift; sourceTree = "<group>"; };
 		A20000010000000000000008 /* ModelGuide.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ModelGuide.txt; sourceTree = "<group>"; };
-		A20000010000000000000009 /* StudyFocusPrototype.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudyFocusPrototype.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000010000000000000009 /* FocusLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A20000010000000000000010 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
-		A20000010000000000000011 /* StudyFocusBlankClassifier.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder; path = StudyFocusBlankClassifier.mlpackage; sourceTree = "<group>"; };
+		A20000010000000000000011 /* FocusLogBlankClassifier.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FocusLogBlankClassifier.mlpackage; path = StudyFocusBlankClassifier.mlpackage; sourceTree = "<group>"; };
 		A20000010000000000000012 /* MediaPipeFaceLandmarkerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaPipeFaceLandmarkerService.swift; sourceTree = "<group>"; };
 		A20000010000000000000013 /* face_landmarker.task */ = {isa = PBXFileReference; lastKnownFileType = file; path = face_landmarker.task; sourceTree = "<group>"; };
 		A20000010000000000000014 /* MPPMediaPipeFaceLandmarkerBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MPPMediaPipeFaceLandmarkerBridge.h; sourceTree = "<group>"; };
@@ -68,17 +68,17 @@
 		A40000010000000000000001 = {
 			isa = PBXGroup;
 			children = (
-				A40000010000000000000002 /* StudyFocusPrototype */,
+				A40000010000000000000002 /* FocusLog */,
 				A40000010000000000000003 /* Products */,
 				2B07ED4405058E3CC91B57EE /* Pods */,
 				F35E139585607A072B3710A8 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
-		A40000010000000000000002 /* StudyFocusPrototype */ = {
+		A40000010000000000000002 /* FocusLog */ = {
 			isa = PBXGroup;
 			children = (
-				A20000010000000000000001 /* StudyFocusPrototypeApp.swift */,
+				A20000010000000000000001 /* FocusLogApp.swift */,
 				A20000010000000000000002 /* ContentView.swift */,
 				A40000010000000000000004 /* Models */,
 				A40000010000000000000005 /* Services */,
@@ -86,13 +86,14 @@
 				A40000010000000000000007 /* Views */,
 				A40000010000000000000008 /* Resources */,
 			);
+			name = FocusLog;
 			path = StudyFocusPrototype;
 			sourceTree = "<group>";
 		};
 		A40000010000000000000003 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A20000010000000000000009 /* StudyFocusPrototype.app */,
+				A20000010000000000000009 /* FocusLog.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -146,7 +147,7 @@
 			isa = PBXGroup;
 			children = (
 				A20000010000000000000008 /* ModelGuide.txt */,
-				A20000010000000000000011 /* StudyFocusBlankClassifier.mlpackage */,
+				A20000010000000000000011 /* FocusLogBlankClassifier.mlpackage */,
 				A20000010000000000000013 /* face_landmarker.task */,
 			);
 			path = Models;
@@ -163,9 +164,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A50000010000000000000001 /* StudyFocusPrototype */ = {
+		A50000010000000000000001 /* FocusLog */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A60000010000000000000002 /* Build configuration list for PBXNativeTarget "StudyFocusPrototype" */;
+			buildConfigurationList = A60000010000000000000002 /* Build configuration list for PBXNativeTarget "FocusLog" */;
 			buildPhases = (
 				0ED01AB7A852C1426C514463 /* [CP] Check Pods Manifest.lock */,
 				A30000010000000000000002 /* Sources */,
@@ -176,9 +177,9 @@
 			);
 			dependencies = (
 			);
-			name = StudyFocusPrototype;
-			productName = StudyFocusPrototype;
-			productReference = A20000010000000000000009 /* StudyFocusPrototype.app */;
+			name = FocusLog;
+			productName = FocusLog;
+			productReference = A20000010000000000000009 /* FocusLog.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -196,7 +197,7 @@
 					};
 				};
 			};
-			buildConfigurationList = A60000010000000000000001 /* Build configuration list for PBXProject "StudyFocusPrototype" */;
+			buildConfigurationList = A60000010000000000000001 /* Build configuration list for PBXProject "FocusLog" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -209,7 +210,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A50000010000000000000001 /* StudyFocusPrototype */,
+				A50000010000000000000001 /* FocusLog */,
 			);
 		};
 /* End PBXProject section */
@@ -219,7 +220,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10000010000000000000010 /* StudyFocusBlankClassifier.mlpackage in Resources */,
+				A10000010000000000000010 /* FocusLogBlankClassifier.mlpackage in Resources */,
 				A10000010000000000000012 /* face_landmarker.task in Resources */,
 				A10000010000000000000009 /* LaunchScreen.storyboard in Resources */,
 				A10000010000000000000008 /* ModelGuide.txt in Resources */,
@@ -266,7 +267,7 @@
 				A10000010000000000000003 /* SessionModels.swift in Sources */,
 				A10000010000000000000006 /* StatusCard.swift in Sources */,
 				A10000010000000000000014 /* StudyBehaviorHistoryStore.swift in Sources */,
-				A10000010000000000000001 /* StudyFocusPrototypeApp.swift in Sources */,
+				A10000010000000000000001 /* FocusLogApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -346,7 +347,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lgai.studyfocusprototype;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lgai.focuslog;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -383,7 +384,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lgai.studyfocusprototype;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lgai.focuslog;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -398,7 +399,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A60000010000000000000001 /* Build configuration list for PBXProject "StudyFocusPrototype" */ = {
+		A60000010000000000000001 /* Build configuration list for PBXProject "FocusLog" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A80000010000000000000001 /* Debug */,
@@ -407,7 +408,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A60000010000000000000002 /* Build configuration list for PBXNativeTarget "StudyFocusPrototype" */ = {
+		A60000010000000000000002 /* Build configuration list for PBXNativeTarget "FocusLog" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A80000010000000000000003 /* Debug */,

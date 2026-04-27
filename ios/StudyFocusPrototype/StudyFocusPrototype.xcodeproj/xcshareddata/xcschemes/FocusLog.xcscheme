@@ -15,8 +15,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A50000010000000000000001"
-               BuildableName = "StudyFocusPrototype.app"
-               BlueprintName = "StudyFocusPrototype"
+               BuildableName = "FocusLog.app"
+               BlueprintName = "FocusLog"
                ReferencedContainer = "container:StudyFocusPrototype.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -43,8 +43,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A50000010000000000000001"
-            BuildableName = "StudyFocusPrototype.app"
-            BlueprintName = "StudyFocusPrototype"
+            BuildableName = "FocusLog.app"
+            BlueprintName = "FocusLog"
             ReferencedContainer = "container:StudyFocusPrototype.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -60,8 +60,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A50000010000000000000001"
-            BuildableName = "StudyFocusPrototype.app"
-            BlueprintName = "StudyFocusPrototype"
+            BuildableName = "FocusLog.app"
+            BlueprintName = "FocusLog"
             ReferencedContainer = "container:StudyFocusPrototype.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
